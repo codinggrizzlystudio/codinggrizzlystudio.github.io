@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Coding Grizzly Studio">
+  <rect width="64" height="64" rx="16" fill="#0E2B1E"/>
+  <circle cx="19" cy="20" r="7" fill="#F3C969"/>
+  <circle cx="45" cy="20" r="7" fill="#F3C969"/>
+  <circle cx="19" cy="20" r="3.5" fill="#0E2B1E"/>
+  <circle cx="45" cy="20" r="3.5" fill="#0E2B1E"/>
+  <path d="M16 34c0-10.5 7.2-18 16-18s16 7.5 16 18c0 9.4-6.4 16-16 16s-16-6.6-16-16Z" fill="#2F7A4A"/>
+  <ellipse cx="32" cy="39" rx="9" ry="7" fill="#E9E1CF"/>
+  <path d="M28.5 36.2h7c.9 0 1.4 1 .8 1.7l-3.5 3.6a1 1 0 0 1-1.6 0l-3.5-3.6c-.6-.7-.1-1.7.8-1.7Z" fill="#0E2B1E"/>
+  <circle cx="24.5" cy="31" r="2.2" fill="#0E2B1E"/>
+  <circle cx="39.5" cy="31" r="2.2" fill="#0E2B1E"/>
+</svg>
