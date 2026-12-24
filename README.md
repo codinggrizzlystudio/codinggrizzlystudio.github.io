@@ -4,4 +4,6 @@ Static website for **Coding Grizzly Studio LLC** (`https://codinggrizzlystudio.c
 
 - `/` — Studio overview, flagship app (KeepBinder), principles, and company contact
 - `/privacy/` — Privacy Policy
-- `/support/` — Support & Contact
+- `/support/` — Support & Contact, and the KeepBinder FAQ (the app's **Support & FAQ** button opens this page)
+
+`keepbinder.com` redirects to this site's home page.
