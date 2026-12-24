@@ -517,6 +517,36 @@
     color: var(--ink-secondary);
   }
 
+  .faq-list {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .faq-item {
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    corner-shape: squircle;
+  }
+
+  .faq-item summary {
+    box-sizing: border-box;
+    min-block-size: 44px;
+    padding-inline: 1.25rem;
+    padding-block: 0.85rem;
+    font-weight: 650;
+    color: var(--ink-primary);
+    cursor: pointer;
+  }
+
+  .faq-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    padding-inline: 1.25rem;
+    padding-block-end: 1.25rem;
+  }
+
   .meta-line {
     font-size: 0.9rem;
     color: var(--ink-secondary);
