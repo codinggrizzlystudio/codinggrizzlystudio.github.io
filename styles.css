@@ -356,6 +356,11 @@
     margin-block-start: 0.65rem;
   }
 
+  .product-list {
+    display: grid;
+    gap: 1.5rem;
+  }
+
   .product-card {
     background-color: var(--surface-card);
     border: 1px solid var(--border-subtle);
